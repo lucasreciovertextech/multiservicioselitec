@@ -19,9 +19,9 @@ page_hero(
     'Cuidado de mayores'
 );
 ?>
-<section class="mx-auto grid max-w-6xl gap-10 px-4 py-16 md:grid-cols-2 md:items-center">
+<section class="mx-auto grid max-w-6xl gap-8 px-5 pt-16 pb-12 sm:px-8 md:grid-cols-2 md:items-center md:gap-12 md:pt-20 md:pb-16">
   <img src="<?= e(url('/media/mayores-manzana.webp')) ?>" alt="Una cuidadora con uniforme le ofrece una manzana a una persona mayor." class="aspect-4/3 w-full rounded-card object-cover">
-  <div class="grid gap-4 text-lg">
+  <div class="grid gap-6 text-lg">
     <p>En Multiservicios Elitec contamos con un servicio de cuidado de mayores orientado a acompañar y atender a las personas que necesitan apoyo en su día a día. Trabajamos con un enfoque humano, cercano y responsable, dando importancia al bienestar, la tranquilidad y la confianza de cada familia.</p>
     <h2 class="font-display text-3xl">Un servicio adaptado a cada situación</h2>
     <p>Sabemos que cada persona y cada hogar tienen necesidades diferentes, por eso ofrecemos una atención flexible y personalizada. Nuestro objetivo es proporcionar apoyo con cercanía, compromiso y calidad en el servicio, adaptándonos a cada caso.</p>

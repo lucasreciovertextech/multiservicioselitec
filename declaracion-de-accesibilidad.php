@@ -13,9 +13,9 @@ $page = [
 require __DIR__ . '/includes/layout-start.php';
 $contact = site_contact();
 ?>
-<article class="mx-auto max-w-3xl px-4 py-14">
-  <h1 class="font-display text-4xl">Declaración de accesibilidad</h1>
-  <div class="mt-6 grid gap-4 text-lg">
+<article class="mx-auto max-w-3xl px-5 py-12 sm:px-8 md:py-16">
+  <h1 class="font-display text-4xl leading-snug">Declaración de accesibilidad</h1>
+  <div class="mt-10 grid gap-6 text-lg">
     <h2 class="font-display text-2xl">Política de accesibilidad</h2>
     <p>La empresa Multiservicios Elitec se ha comprometido a hacer accesible su sitio web de conformidad con el Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, o desarrollos financiados desde Europa.</p>
     <p>La presente declaración de accesibilidad se aplica al sitio web, excluyendo los contenidos incrustados provenientes de otros dominios.</p>

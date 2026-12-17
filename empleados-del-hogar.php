@@ -19,8 +19,8 @@ page_hero(
     'Empleados del hogar'
 );
 ?>
-<section class="mx-auto grid max-w-6xl gap-10 px-4 py-16 md:grid-cols-2 md:items-center">
-  <div class="grid gap-4 text-lg">
+<section class="mx-auto grid max-w-6xl gap-8 px-5 pt-16 pb-12 sm:px-8 md:grid-cols-2 md:items-center md:gap-12 md:pt-20 md:pb-16">
+  <div class="grid gap-6 text-lg">
     <p>En Multiservicios Elitec contamos con servicio de empleados del hogar para familias que necesitan ayuda en la organización y mantenimiento de su vivienda.</p>
     <p>Ofrecemos un apoyo pensado para facilitar las tareas diarias y aportar comodidad, confianza y tranquilidad en el entorno del hogar.</p>
     <h2 class="font-display text-3xl">Un servicio adaptado a cada familia</h2>

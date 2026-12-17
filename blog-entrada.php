@@ -16,10 +16,10 @@ if ($post === null) {
     ];
     require __DIR__ . '/includes/layout-start.php';
     ?>
-    <article class="mx-auto max-w-3xl px-4 py-12">
+    <article class="mx-auto max-w-3xl px-5 py-12 sm:px-8 md:py-16">
       <h1 class="font-display text-4xl">No encontramos este artículo</h1>
-      <p class="mt-4 text-lg">El enlace no corresponde a ninguna entrada del blog.</p>
-      <a href="<?= e(url('/blog')) ?>" class="mt-6 inline-flex font-bold text-aqua-deep">Volver al blog</a>
+      <p class="mt-6 text-lg">El enlace no corresponde a ninguna entrada del blog.</p>
+      <a href="<?= e(url('/blog')) ?>" class="mt-8 inline-flex font-bold text-aqua-deep">Volver al blog</a>
     </article>
     <?php
     require __DIR__ . '/includes/layout-end.php';
@@ -34,16 +34,16 @@ $page = [
 
 require __DIR__ . '/includes/layout-start.php';
 ?>
-<article class="mx-auto max-w-3xl px-4 py-12">
+<article class="mx-auto max-w-3xl px-5 py-12 sm:px-8 md:py-16">
   <a href="<?= e(url('/blog')) ?>" class="text-sm font-bold text-aqua-deep">Blog</a>
-  <h1 class="mt-3 font-display text-4xl leading-tight"><?= e($post['title']) ?></h1>
-  <p class="mt-3 text-sm text-muted">
+  <h1 class="mt-5 font-display text-4xl leading-snug"><?= e($post['title']) ?></h1>
+  <p class="mt-5 text-sm text-muted">
     <?php if ($post['author'] !== ''): ?>Por <?= e($post['author']) ?><?php endif; ?>
     <?php if ($post['author'] !== '' && $post['date'] !== ''): ?> · <?php endif; ?>
     <?= e($post['date']) ?>
   </p>
-  <img src="<?= e(url($post['image'])) ?>" alt="<?= e($post['image_alt']) ?>" class="mt-6 aspect-video w-full rounded-card object-cover">
-  <div class="mt-6 grid gap-4 text-lg">
+  <img src="<?= e(url($post['image'])) ?>" alt="<?= e($post['image_alt']) ?>" class="mt-8 aspect-video w-full rounded-card object-cover">
+  <div class="mt-10 grid gap-6 text-lg">
     <?php foreach ($post['paragraphs'] as $paragraph): ?>
       <p><?= e($paragraph) ?></p>
     <?php endforeach; ?>

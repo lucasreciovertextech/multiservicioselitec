@@ -3,8 +3,8 @@
 @source "..";
 
 @theme {
-  --font-sans: "Source Sans 3", "Lato", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Atkinson Hyperlegible", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Besley", Georgia, "Times New Roman", serif;
 
   --color-ink: #1a2632;
   --color-ink-soft: #243444;
@@ -32,7 +32,13 @@
     background: var(--color-paper);
     color: var(--color-ink);
     font-family: var(--font-sans);
-    line-height: 1.55;
+    line-height: 1.7;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.2;
   }
 
   button:not(:disabled),

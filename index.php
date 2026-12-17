@@ -13,15 +13,13 @@ $page = [
 require __DIR__ . '/includes/layout-start.php';
 $contact = site_contact();
 ?>
-<section class="bg-ink text-surface">
-  <div class="mx-auto max-w-6xl px-5 pt-16 pb-36 sm:px-8 md:pt-24 md:pb-44">
-    <p class="text-sm font-bold tracking-wide text-aqua"><?= e(cities_line(' · ')) ?></p>
-    <h1 class="mt-6 max-w-3xl font-display text-4xl leading-snug font-semibold text-balance md:max-w-4xl md:text-6xl">
-      <span class="md:block">Cuidamos la casa</span>
-      <span class="md:block">y a quien vive en ella.</span>
-    </h1>
-    <p class="mt-6 max-w-xl text-lg text-sky">Limpieza, empleados del hogar, cuidado de mayores, niñeras y pequeñas reformas. Un equipo familiar, cerca de tu casa.</p>
-    <div class="mt-10 flex flex-wrap gap-4">
+<section class="relative isolate overflow-hidden">
+  <img src="<?= e(url('/media/hero.webp')) ?>" alt="Cuidadora acompañando a una persona mayor y a un familiar en el salón de casa." class="absolute inset-0 size-full object-cover">
+  <div class="absolute inset-0 bg-ink/65" aria-hidden="true"></div>
+  <div class="relative mx-auto max-w-6xl px-5 py-20 sm:px-8 md:py-28 lg:py-32">
+    <h1 class="max-w-4xl font-display text-4xl leading-snug font-semibold text-aqua text-balance md:text-6xl">Soluciones para el hogar, empresas y comunidades</h1>
+    <p class="mt-5 max-w-3xl text-lg text-surface md:text-xl">En Multiservicios Elitec ofrecemos servicios de limpieza, empleados del hogar, cuidado de mayores, niñeras y canguros, así como mantenimiento y pequeñas reformas, siempre con un servicio cercano, profesional y de calidad.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
       <a href="<?= e($contact['phone_href']) ?>" class="inline-flex items-center gap-2 rounded-full bg-ember px-5 py-3 font-bold text-on-ember">
         <?= icon('phone', 'size-4') ?>
         Llamar al <?= e($contact['phone_display']) ?>
@@ -33,12 +31,6 @@ $contact = site_contact();
     </div>
   </div>
 </section>
-
-<div class="bg-paper">
-  <div class="mx-auto max-w-6xl px-5 pb-4 sm:px-8 md:pb-6">
-    <img src="<?= e(url('/media/hero.webp')) ?>" alt="Cuidadora acompañando a una persona mayor y a un familiar en el salón de casa." class="-mt-20 aspect-[2/1] w-full rounded-card object-cover md:-mt-28">
-  </div>
-</div>
 
 <section class="bg-paper" aria-label="Datos de la empresa">
   <dl class="mx-auto grid max-w-6xl gap-6 border-b border-line px-5 py-8 sm:grid-cols-3 sm:px-8 md:py-10">
@@ -121,7 +113,7 @@ $contact = site_contact();
     <p class="mt-3 max-w-2xl text-sky">Nos adaptamos a hogares, oficinas, comunidades y familias en estas ciudades.</p>
     <ul class="mt-8 flex flex-wrap gap-x-8 gap-y-4">
       <?php foreach ($contact['cities'] as $city): ?>
-        <li class="font-display text-5xl leading-none text-ember md:text-6xl"><?= e($city) ?></li>
+        <li class="font-display text-4xl leading-none text-surface md:text-5xl"><?= e($city) ?></li>
       <?php endforeach; ?>
     </ul>
   </div>

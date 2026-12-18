@@ -57,14 +57,16 @@
   </div>
 </footer>
 <div class="border-t border-line bg-surface text-ink">
-  <div class="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-6 text-sm sm:px-8 md:flex-row md:items-center md:justify-between">
-    <p class="text-muted">© 2026 Multiservicios Elitec. Todos los derechos reservados.</p>
-    <ul class="flex flex-wrap gap-x-4 gap-y-2">
+  <div class="mx-auto grid max-w-6xl gap-4 px-5 py-6 sm:px-8">
+    <ul class="flex flex-wrap justify-center gap-x-8 gap-y-2 text-base font-semibold">
       <?php foreach (legal_nav() as $item): ?>
         <li><a href="<?= e(url($item['href'])) ?>" class="text-ink hover:text-aqua-deep"><?= e($item['label']) ?></a></li>
       <?php endforeach; ?>
     </ul>
-    <p class="text-muted">Producido por <a href="https://vertextech.com.ar" class="font-semibold text-ember-deep underline" target="_blank" rel="noopener noreferrer">Vertextech</a></p>
+    <div class="flex flex-col gap-2 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
+      <p>© 2026 Multiservicios Elitec. Todos los derechos reservados.</p>
+      <p>Producido por <a href="https://vertextech.com.ar" class="font-semibold text-ember-deep underline" target="_blank" rel="noopener noreferrer">Vertextech</a></p>
+    </div>
   </div>
 </div>
 <div class="fixed inset-x-0 bottom-0 z-40 flex border-t border-line bg-surface lg:hidden">

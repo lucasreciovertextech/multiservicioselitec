@@ -3,8 +3,8 @@
 @source "..";
 
 @theme {
-  --font-sans: "Atkinson Hyperlegible", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Besley", Georgia, "Times New Roman", serif;
+  --font-sans: "Archivo", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Archivo", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
 
   --color-ink: #1a2632;
   --color-ink-soft: #243444;

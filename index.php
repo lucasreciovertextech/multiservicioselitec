@@ -113,7 +113,7 @@ $contact = site_contact();
     <p class="mt-3 max-w-2xl text-sky">Nos adaptamos a hogares, oficinas, comunidades y familias en estas ciudades.</p>
     <ul class="mt-8 flex flex-wrap gap-x-8 gap-y-4">
       <?php foreach ($contact['cities'] as $city): ?>
-        <li class="font-display text-4xl leading-none text-surface md:text-5xl"><?= e($city) ?></li>
+        <li class="font-display text-xl leading-none text-surface md:text-2xl"><?= e($city) ?></li>
       <?php endforeach; ?>
     </ul>
   </div>

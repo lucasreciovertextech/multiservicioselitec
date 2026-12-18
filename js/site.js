@@ -47,7 +47,7 @@
       if (openIcon) openIcon.classList.toggle("hidden", !open);
       if (closeIcon) closeIcon.classList.toggle("hidden", open);
       var label = toggle.querySelector("[data-menu-label]");
-      if (label) label.textContent = open ? "Abrir menú" : "Cerrar menú";
+      if (label) label.textContent = open ? "Menú" : "Cerrar";
     });
   }
 
